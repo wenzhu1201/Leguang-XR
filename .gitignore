@@ -33,8 +33,8 @@ google-services.json
 # Android Profiling
 *.hprof
 
-# 商品素材（模型与商品清单，约 170 MB）与本地备份，不进仓库
-app/src/main/assets/
+# 本地备份与安装包，不进仓库
+# （商品素材 assets/ 已入库，保证 clone 就能构建出带 5 件商品的完整包）
 *.bak*
 *.bak_*
 *.apk

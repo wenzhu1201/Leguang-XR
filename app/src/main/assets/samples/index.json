@@ -1,0 +1,123 @@
+{
+  "shop": {
+    "name": "文竹",
+    "city": "北京",
+    "avatar": "",
+    "xianyu": "https://www.goofish.com/personal?userId=49376208",
+    "bili": "https://b23.tv/Zad5oaV",
+    "wechat": ""
+  },
+  "sellers": [
+    {
+      "id": "wenzhu",
+      "name": "文竹",
+      "city": "北京",
+      "avatar": "",
+      "xianyu": "https://www.goofish.com/personal?userId=49376208",
+      "bili": "https://b23.tv/Zad5oaV"
+    },
+    {
+      "id": "idea",
+      "name": "Idea",
+      "city": "天津",
+      "avatar": "",
+      "xianyu": "https://www.goofish.com/personal?userId=1578334241",
+      "bili": ""
+    }
+  ],
+  "items": [
+    {
+      "title": "套餐 · 一荤一汤两碟（整盘一个模型）",
+      "price": "演示",
+      "desc": "木托盘上红烧肉盖饭、蛋花汤、凉拌黄瓜、酱油碟，五件按真实比例合成的一整盘模型：前后左右相对位置都固定在文件里，翻页、挪位都不会再散架。",
+      "link": "",
+      "linkB": "",
+      "seller": "wenzhu",
+      "spin": false,
+      "anim": false,
+      "idx": 0,
+      "rotY": 0,
+      "realW": 0.52,
+      "realH": 0.24,
+      "realD": 0.52,
+      "kind": "glb",
+      "model": "taocan/整盘套餐.glb"
+    },
+    {
+      "title": "青蛇 · 文竹首作",
+      "price": "面议",
+      "desc": "这是文竹第一次用 VRoid 亲手做的模型。她叫青蛇",
+      "link": "",
+      "linkB": "",
+      "seller": "wenzhu",
+      "spin": false,
+      "anim": true,
+      "idx": 1,
+      "rotY": 0,
+      "kind": "vrm",
+      "model": "qingshe/qingshe_dance.vrm",
+      "cover": "qingshe/cover.png",
+      "intro": "qingshe/intro.wav",
+      "audio": "qingshe/play.mp3"
+    },
+    {
+      "title": "服装展示",
+      "price": "",
+      "desc": "展示服装",
+      "link": "",
+      "linkB": "",
+      "seller": "wenzhu",
+      "spin": true,
+      "anim": false,
+      "idx": 2,
+      "rotY": 180,
+      "kind": "glb",
+      "model": "s1798121528105/原创模特-燕麦开衫灰绿西裤.glb",
+      "cover": "s1798121528105/cover.png"
+    },
+    {
+      "title": "关节人偶 · 可拼装",
+      "price": "演示",
+      "desc": "原创图切成 头 / 躯干 / 臀部 / 左右臂（带肩膀）/ 左右单腿 七件，各自生成模型。头显里可自由摆放，点「固定」焊成一体，点「拆开」重拼。",
+      "link": "",
+      "linkB": "",
+      "seller": "wenzhu",
+      "spin": false,
+      "anim": false,
+      "idx": 3,
+      "rotY": 0,
+      "scaleK": 0.2,
+      "kind": "other",
+      "parts": [
+        "dollasm/parts/p0_head.glb",
+        "dollasm/parts/p1_torso_mid.glb",
+        "dollasm/parts/p2_pelvis.glb",
+        "dollasm/parts/p3_armL.glb",
+        "dollasm/parts/p4_armR.glb",
+        "dollasm/parts/p5_legL_single.glb",
+        "dollasm/parts/p6_legR_single.glb"
+      ],
+      "asm": true,
+      "model": "dollasm/parts/p0_head.glb"
+    },
+    {
+      "title": "布艺沙发 · 浅灰米白三人位",
+      "price": "演示",
+      "desc": "浅灰米白布艺三人沙发：三块独立坐垫 + 三块靠背枕、两侧圆弧扶手、原木四腿、布料细纹理。PICO SGS 低模（rodin-2.5-extreme-low，2 万面、2K 贴图）图生 3D，花了 150 赠送积分。头显里点「实际大小」能按 2.1 米真实长度（三人位）摆出来，比一比家里放不放得下。",
+      "link": "",
+      "linkB": "",
+      "seller": "wenzhu",
+      "spin": true,
+      "anim": false,
+      "idx": 4,
+      "rotY": 0,
+      "scaleK": 0.35,
+      "realW": 2.1,
+      "realH": 0.85,
+      "realD": 0.92,
+      "kind": "glb",
+      "model": "sofa/布艺沙发.glb",
+      "cover": "sofa/cover.png"
+    }
+  ]
+}
